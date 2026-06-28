@@ -68,4 +68,5 @@ tryAgain.addEventListener("click", (e) =>{
     score = 20;
     scoreEl.textContent = score;
     input.disabled = false;
+    number = Number(Math.trunc(Math.random() * 20 + 1));
 })

@@ -9,7 +9,6 @@ body{
 }
 
 main{
-    border: 2px solid black;
     margin: auto;
     min-width: 50%;
     min-height: 100vh;
@@ -73,6 +72,17 @@ input{
     width: 40%;
     height: 4rem;
     background-color: white;
+}
+
+.card{
+    transform: translateY(500px);
+    opacity: 0;
+}
+
+.normal{
+    transform: translateY(0px);
+    opacity: 1;
+    transition: all 0.5s;
 }
 
 @media (max-width: 767px) {

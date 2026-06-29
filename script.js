@@ -70,3 +70,24 @@ tryAgain.addEventListener("click", (e) =>{
     input.disabled = false;
     number = Number(Math.trunc(Math.random() * 20 + 1));
 })
+
+const cards = document.querySelector(".card");
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        // entry.target.classList.toggle("normal", entry.isIntersecting);
+        // observer.unobserve(entry.target)
+        
+        // An alternative to the toggle using conditional statement
+        if(entry.isIntersecting){
+            entry.target.classList.add("normal");
+            // observer.unobserve(entry.target)
+        }
+    });
+},
+{
+    // threshold: 0.1,
+    // rootMargin: "-100px"
+});
+
+ observer.observe(cards);

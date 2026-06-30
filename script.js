@@ -69,7 +69,7 @@ tryAgain.addEventListener("click", (e) =>{
     scoreEl.textContent = score;
     input.disabled = false;
     number = Number(Math.trunc(Math.random() * 20 + 1));
-})
+});
 
 const cards = document.querySelector(".card");
 
